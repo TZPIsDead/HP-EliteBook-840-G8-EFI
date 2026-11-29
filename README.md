@@ -19,3 +19,11 @@ Fingerprint, camera, trackpad physical click, mic (WIP), AirDrop.
 - `config.plist` – active
 - `config-fallback-no-graphics.plist` – rollback, WhateverXe off, verbose
 - `.efi` files are signed with my own Secure Boot db key; re-sign with yours or keep Secure Boot off.
+
+## Credits
+- [labrouss](https://github.com/labrouss) – base EliteBook 840 G8 EFI, SSDTs, TGLDmic, RidgeKey
+- [acidanthera](https://github.com/acidanthera) – OpenCore, Lilu, AppleALC, VirtualSMC, BrightnessKeys, CpuTscSync, RTCMemoryFixup, VoodooPS2
+- [OpenIntelWireless](https://github.com/OpenIntelWireless) – AirportItlwm, IntelBluetooth
+- [VoodooI2C](https://github.com/VoodooI2C) – VoodooI2C trackpad drivers
+- [chris1111](https://github.com/chris1111) – Flavours-macOS26 theme
+- WhateverXe developers – Iris Xe graphics acceleration
