@@ -26,6 +26,6 @@ Fingerprint, camera, mic (WIP), AirDrop.
 - [OpenIntelWireless](https://github.com/OpenIntelWireless) – AirportItlwm, IntelBluetooth
 - [VoodooI2C](https://github.com/VoodooI2C) – VoodooI2C trackpad drivers
 - [chris1111](https://github.com/chris1111) – Flavours-macOS26 theme
-- WhateverXe developers – Iris Xe graphics acceleration
+- [b00t0x](https://github.com/b00t0x/WhateverXe) - WhateverXe developers – Iris Xe graphics acceleration
  
 - Claude Code
