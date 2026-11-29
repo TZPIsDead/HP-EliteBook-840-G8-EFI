@@ -28,3 +28,4 @@ Fingerprint, camera, mic (WIP), AirDrop.
 - [chris1111](https://github.com/chris1111) – Flavours-macOS26 theme
 - WhateverXe developers – Iris Xe graphics acceleration
  
+- Claude Code
