@@ -1,0 +1,7 @@
+*.key
+*.pem
+*.auth
+*.esl
+*.zip
+*.dmg
+com.apple.recovery.boot/
