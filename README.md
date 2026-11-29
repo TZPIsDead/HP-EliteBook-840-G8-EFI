@@ -1,4 +1,4 @@
-# HP EliteBook 840 G8 – OpenCore EFI (macOS Sequoia 15)
+# HP EliteBook 840 G8 – OpenCore EFI (Tested macOS Sequoia 15 aswell as Ventura)
 
 **Hardware:** i7-1165G7 · Iris Xe · Intel AX210 · booted from external USB SSD
 **OpenCore:** 1.0.8 · **SMBIOS:** MacBookPro16,2
