@@ -27,3 +27,4 @@ Fingerprint, camera, mic (WIP), AirDrop.
 - [VoodooI2C](https://github.com/VoodooI2C) – VoodooI2C trackpad drivers
 - [chris1111](https://github.com/chris1111) – Flavours-macOS26 theme
 - WhateverXe developers – Iris Xe graphics acceleration
+ 
